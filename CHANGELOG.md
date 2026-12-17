@@ -21,7 +21,9 @@ could encounter in a previously released version.
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- **Italian interface** — Novalist can now be used in Italian. Pick Italiano under Settings → Appearance → Language, or let a first launch follow an Italian operating system. Thanks to MattiaPeterle for the translation.
 
 ---
 
